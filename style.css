@@ -187,6 +187,7 @@ section {
   font-size: 0.8rem;
   flex-shrink: 0;
 }
+.course-note { font-size: 0.82rem; color: var(--ink-light); }
 
 /* ── Research ── */
 .research-item {
@@ -228,7 +229,15 @@ section {
   color: var(--ink-mid);
   line-height: 1.6;
 }
-.research-item .read-link {
+.research-item .desc + .desc { margin-top: 0.7rem; }
+.research-item .supervisors {
+  font-size: 0.88rem;
+  font-style: italic;
+  color: var(--ink-light);
+  margin-bottom: 0.6rem;
+}
+.research-item .read-link,
+.project-item .read-link {
   display: inline-block;
   margin-top: 0.6rem;
   font-family: var(--mono);
@@ -304,6 +313,26 @@ section {
   text-transform: uppercase;
   flex-shrink: 0;
 }
+
+/* ── Talks ── */
+.talk-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: baseline;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--paper-warm);
+}
+.talk-item:last-child { border-bottom: none; }
+.talk-date {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: var(--ink-light);
+  flex-shrink: 0;
+  min-width: 70px;
+  letter-spacing: 0.04em;
+}
+.talk-item h3 { font-size: 0.97rem; font-weight: 400; }
+.talk-venue { font-size: 0.88rem; font-style: italic; color: var(--ink-light); }
 
 /* ── Footer ── */
 footer {

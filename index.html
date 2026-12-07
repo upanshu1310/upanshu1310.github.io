@@ -19,7 +19,7 @@
       <li><a href="#coursework">Courses</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#blog">Writing</a></li>
+      <!-- <li><a href="#blog">Writing</a></li> -->
     </ul>
   </div>
 </nav>
@@ -28,8 +28,9 @@
   <p class="hero-label">Mathematics · Physics · Ashoka University</p>
   <h1>Upanshu<br><em>Lakhani</em></h1>
   <p class="hero-body">
-    Final-year undergraduate at Ashoka University majoring in Mathematics with a minor in Physics
-    and concentration in Astronomy. Interested in mathematical and theoretical physics, geometry in physics, coding.
+    Final-year undergraduate at Ashoka University, majoring in Mathematics with a minor in Physics
+    and a concentration in Astronomy. Working towards mathematical and theoretical physics, with
+    a current focus on general relativity and cosmology through my thesis on signature change and the Big Bang.
   </p>
   <div class="links">
     <a class="link-pill" href="mailto:upanshu.lakhani_ugt2023@ashoka.edu.in" target="_blank">Email</a>
@@ -47,17 +48,18 @@
   </div>
   <div class="about-body">
     <p>
-      I'm a mathematics major at Ashoka University (CGPA 3.80), with a minor in Physics and a
-      concentration in Astronomy. Before Ashoka I studied Physics at Mithibai College, Mumbai (transferred after 1st year),
+      I'm a mathematics major at Ashoka University (CGPA 3.80; Dean's List in four of six semesters),
+      with a minor in Physics and a concentration in Astronomy. Before Ashoka I studied Physics at Mithibai College, Mumbai (transferred after 1st year),
       and before that completed my A Levels at Podar International School with A* in Physics,
       Mathematics, and Chemistry.
     </p>
     <p>
       My academic interests lie at the intersection of pure mathematics and theoretical physics —
-      particularly in quantum mechanics, geometry and symmetry in physics. I also enjoy coding and building small projects.
+      particularly geometry and symmetry in physics, general relativity, and quantum mechanics.
+      I also enjoy coding, especially simulations of physical systems.
     </p>
     <p>
-      Outside coursework I served as a Teaching Assistant for the Observing the Cosmos lab course,
+      Outside coursework I served as a Teaching Assistant for the Observing the Cosmos lab course (Spring 2026),
       and previously as an advisor for the Mathematics Society and Head of Outreach for the
       Astronomy Society, where I helped organise ASAC (Ashoka Student Astronomy Conference) — India's first astronomy conference aimed at undergraduates.
     </p>
@@ -66,8 +68,6 @@
     </p>
   </div>
 </section>
-
-<!-- <iframe style="width: 800px; height: 1200px; overflow: hidden;"  scrolling="no" frameborder="0" src="https://editor.p5js.org/upanshulakhani/full/45VTHck3A"></iframe> -->
 
 <!-- Coursework -->
 <section id="coursework">
@@ -79,9 +79,9 @@
     <div class="course-group">
       <h3>Mathematics</h3>
       <ul class="course-list">
-        <li>Calculus</li>
+        <li>Calculus<em class="course-note">(Mithibai)</em></li>
         <li>Linear Algebra &amp; Matrix Analysis</li>
-        <li>Probability &amp; Statistics</li>
+        <li>Probability &amp; Statistics<em class="course-note">(Mithibai)</em></li>
         <li>Multivariable Calculus</li>
         <li>Real Analysis</li>
         <li>Algebra 1</li>
@@ -91,20 +91,20 @@
         <li>Mathematical Modelling (ODEs)</li>
         <li>Elementary Differential Geometry</li>
         <li>Graduate Geometry</li>
-        <li>Algebra 2<em style="font-size:0.82rem;color:var(--ink-light)">(current)</em></li>
-        <li>Fourier Analysis<em style="font-size:0.82rem;color:var(--ink-light)">(current)</em></li>
+        <li>Algebra 2<em class="course-note">(current)</em></li>
+        <li>Fourier Analysis<em class="course-note">(current)</em></li>
       </ul>
     </div>
     <div class="course-group">
       <h3>Physics &amp; Astronomy</h3>
       <ul class="course-list">
-        <li>Physics Lab 1</li>
+        <li>Physics Lab 1<em class="course-note">(Mithibai)</em></li>
         <li>Mathematical Physics 1</li>
         <li>Classical Mechanics</li>
         <li>Electricity &amp; Magnetism</li>
         <li>Physics Lab 2</li>
         <li>Thermal Physics</li>
-        <li>Oscillations, Waves &amp; Optics<em style="font-size:0.82rem;color:var(--ink-light)">(audit)</em></li>
+        <li>Oscillations, Waves &amp; Optics<em class="course-note">(audit)</em></li>
         <li>Quantum Mechanics 1</li>
         <li>Quantum Mechanics 2</li>
         <li>Symmetry &amp; Group Theory in Physics</li>
@@ -112,9 +112,9 @@
         <li>Physics of the Universe</li>
         <li>Observing the Cosmos</li>
         <li>Cosmic Messengers 1 (Theory)</li>
-        <li>Statistical Mechanics<em style="font-size:0.82rem;color:var(--ink-light)">(current)</em></li>
-        <li>General Relativity &amp; Cosmology<em style="font-size:0.82rem;color:var(--ink-light)">(current)</em></li>
-        <li>Computational Physics<em style="font-size:0.82rem;color:var(--ink-light)">(current)</em></li>
+        <li>Statistical Mechanics<em class="course-note">(current)</em></li>
+        <li>General Relativity &amp; Cosmology<em class="course-note">(current)</em></li>
+        <li>Computational Physics<em class="course-note">(current)</em></li>
       </ul>
     </div>
   </div>
@@ -129,36 +129,53 @@
 
   <div class="research-item">
     <div class="research-meta">
-      <span class="year">2025–26</span>
+      <span class="year">2026–27</span>
       <span class="status">Thesis · Ongoing</span>
     </div>
-    <h3>The Emergent Big Bang: Signature Change and the Cosmological Singularity</h3>
-    <p class="desc">
-      Fourth-year thesis under Dr. Sourav Ghosh (Mathematics) and Dr. Suratna Das (Physics),
-      Ashoka University. The central question is whether the Big Bang singularity can be
-      understood as a signature-change boundary rather than a genuine breakdown of physics —
-      a perspective developed in a recent paper <a href="https://arxiv.org/abs/2602.02646" target="_blank">(arXiv)</a> by Feng, Mukohyama &amp; Uzan (2026), which
-      proposes rewriting cosmology in a purely Riemannian (Euclidean) 4-manifold, with
-      Lorentzian spacetime patches emerging via a clock field that drives a metric signature flip.
-      The current phase of the thesis involves working through general relativity and developing
-      the mathematical background needed to understand the paper in depth. The goal for next
-      semester is to go beyond the paper and contribute something new.
+    <h3>Emergent Lorentzian Signature and the Big Bang</h3>
+    <p class="supervisors">
+      Undergraduate thesis, Ashoka University. Supervisors: Prof. Suratna Das (Physics) and
+      Prof. Sourav Ghosh (Mathematics).
     </p>
-    <!-- <a class="read-link" href="https://arxiv.org/abs/2602.02646" target="_blank">Paper (arXiv) →</a> -->
+    <p class="desc">
+      My thesis asks whether the Big Bang singularity can be understood as a boundary where the
+      metric signature changes, rather than as a breakdown of physics. It builds on a 2026 proposal
+      by Feng, Mukohyama and Uzan (<a href="https://arxiv.org/abs/2602.02646" target="_blank">arXiv:2602.02646</a>),
+      in which the fundamental theory lives on a four-dimensional Riemannian (positive-definite)
+      manifold, and Lorentzian spacetime emerges in regions where a scalar “clock field” has a
+      non-vanishing gradient.
+    </p>
+    <p class="desc">
+      So far, while taking a course in general relativity, I have worked through the clock-field
+      framework that this proposal rests on, from earlier work by Mukohyama and Uzan
+      (<a href="https://arxiv.org/abs/1301.1361" target="_blank">arXiv:1301.1361</a>). I have
+      reproduced, step by step, how a scalar field on flat Euclidean space acquires Minkowskian
+      dynamics through its coupling to the clock field. I am now working through the curved-space
+      construction: reducing a shift-symmetric Horndeski-type action, decomposing the Riemannian
+      metric in unitary gauge, and working towards showing that the action can be rewritten as a
+      covariant Lorentzian scalar-tensor action.
+    </p>
+    <p class="desc">
+      Next semester, I aim to go beyond reproducing these results and explore an original question
+      within this framework, to be developed with my supervisors.
+    </p>
   </div>
 
   <div class="research-item">
     <div class="research-meta">
-      <span class="year">Dec 2025 - Apr 2026</span>
+      <span class="year">Dec 2025 – Apr 2026</span>
       <span class="status">ISM · Completed</span>
     </div>
     <h3>Unstable Periodic Orbits and Quantum Scarring</h3>
     <p class="desc">
-      An independent study module (ISM) on classical and quantum chaos, centred on the stadium billiard.
-      Covers unstable periodic orbits (UPOs), semiclassical quantisation via the Gutzwiller trace
-      formula, and quantum scarring — the anomalous enhancement of eigenstates along classically
-      unstable trajectories. Includes a Julia billiard simulator and a Python finite-difference
-      Schrödinger solver, both written from scratch.
+      An independent study module (ISM) on classical and quantum chaos, centred on the stadium
+      billiard. Covers the classical theory (Lyapunov exponents, Poincaré sections, ergodicity)
+      and the unstable periodic orbits (UPOs) that form the dense, measure-zero “skeleton” of
+      chaotic dynamics; then quantum ergodicity and Heller’s quantum scars, eigenstates whose
+      probability density concentrates along classically unstable orbits. The numerical part
+      simulates stadium trajectories and Poincaré sections in Julia, and solves the Schrödinger
+      equation on the stadium by finite differences to find scarred eigenstates and match them
+      to their classical UPOs.
     </p>
     <a class="read-link" href="chaos_report_final.pdf" target="_blank">Read report →</a>
   </div>
@@ -168,12 +185,16 @@
       <span class="year">Jun – Aug 2024</span>
       <span class="status">Research · Completed</span>
     </div>
-    <h3>Interpolation of LAB Survey Data — Radio Astronomy</h3>
+    <h3>Radio Astronomy with a Low-Cost Horn Antenna</h3>
     <p class="desc">
-      Interpolated Leiden/Argentine/Bonn (LAB) HI survey data to analyse the 21 cm hydrogen
-      emission line and compare results with a horn antenna. Enhanced an existing Tkinter GUI
-      for data acquisition and analysis; collaborated with a fellow undergraduate under the
-      supervision of Dr. Dipankar Bhattacharya, with weekly progress presentations.
+      Summer research internship at Ashoka on observing the 21 cm hydrogen line with a horn
+      antenna built at the university. We improved the observation method with frequency
+      switching, which I automated in the data-acquisition GUI. To compare our spectra with the
+      Leiden/Argentine/Bonn (LAB) Galactic HI Survey, we set out to reproduce the survey’s
+      beam-weighted spectra ourselves: transforming alt-az pointings to galactic coordinates and
+      convolving the LAB data cube with a Gaussian kernel matched to the antenna’s ~20° beam.
+      Joint work with Mansi Bisht, supervised by Prof. Dipankar Bhattacharya and Philip Cherian,
+      with weekly progress presentations.
     </p>
     <a class="read-link" href="Report_2024_AshokaAstronomyInternship.pdf" target="_blank">Read report →</a>
   </div>
@@ -193,6 +214,22 @@
   </div>
 </section>
 
+<!-- Talks -->
+<section id="talks">
+  <div class="section-header">
+    <h2>Talks</h2>
+    <span class="tag">Presentations</span>
+  </div>
+
+  <div class="talk-item">
+    <span class="talk-date">2024</span>
+    <div>
+      <h3>Radio astronomy with a horn antenna: comparing 21 cm observations with the LAB survey</h3>
+      <span class="talk-venue">Ashoka Physics Student Symposium (APSS)</span>
+    </div>
+  </div>
+</section>
+
 <!-- Projects -->
 <section id="projects">
   <div class="section-header">
@@ -204,14 +241,16 @@
     <div>
       <h3>Stadium Billiard Simulator</h3>
       <p class="desc">
-        A classical billiard simulator written in Julia from scratch — no external dynamics
-        libraries. Identifies five unstable periodic orbits (bouncing-ball, V-shape, diamond,
-        bowtie, double diamond) and plots phase-space portraits for the chaotic regime.
+        Classical billiard simulations in Julia, built on DynamicalBilliards.jl, for my chaos ISM.
+        Traces unstable periodic orbits of the stadium (bouncing-ball, V, diamond, rectangle,
+        double diamond) and uses Poincaré sections to contrast chaotic (stadium) and integrable
+        (rectangle) dynamics.
       </p>
+      <a class="read-link" href="https://github.com/upanshu1310/chaos" target="_blank">Code →</a>
     </div>
     <div class="project-tags">
       <span class="tech-tag">Julia</span>
-      <span class="tech-tag">Dynamics</span>
+      <span class="tech-tag">DynamicalBilliards.jl</span>
     </div>
   </div>
 
@@ -236,11 +275,13 @@
     <div>
       <h3>RTL-SDR GUI for Radio Astronomy</h3>
       <p class="desc">
-        Enhanced an existing GUI (originally developed at IUCAA Pune) for operating an
-        RTL-SDR receiver in radio astronomy experiments. Added new features and streamlined
-        usability for data collection; the improved version is now integrated into the
-        Astronomy Lab course at Ashoka.
+        Extended an existing GUI (originally developed at IUCAA Pune) for recording and analysing
+        the 21 cm hydrogen line with an RTL-SDR receiver. Added automated frequency switching,
+        centre-frequency/bandwidth controls, alt-az labelling with automatic logging, and a
+        timed multi-plot view, and fixed a recording bug. The improved version is now used in
+        the Astronomy Lab course at Ashoka.
       </p>
+      <a class="read-link" href="https://github.com/upanshu1310/ast1080-H1-analysis-tool" target="_blank">Code →</a>
     </div>
     <div class="project-tags">
       <span class="tech-tag">Python</span>
@@ -250,21 +291,22 @@
 
   <div class="project-item">
     <div>
-      <h3>Fourier Series Visualiser</h3>
+      <h3>Fourier Epicycles</h3>
       <p class="desc">
-        An interactive visualisation of Fourier series approximations, illustrating how
-        arbitrary periodic functions decompose into sinusoidal components. Built for
-        teaching and personal exploration.
+        Draw any closed curve and watch it redrawn by a chain of rotating circles. The sketch
+        computes the discrete Fourier transform of the drawn path (implemented directly, no
+        libraries), and a slider sets how many terms are used.
       </p>
+      <a class="read-link" href="https://editor.p5js.org/upanshulakhani/sketches/ds6r0JCml" target="_blank">Run sketch →</a>
     </div>
     <div class="project-tags">
-      <span class="tech-tag">Python</span>
-      <span class="tech-tag">Matplotlib</span>
+      <span class="tech-tag">JavaScript</span>
+      <span class="tech-tag">p5.js</span>
     </div>
   </div>
 </section>
 
-<!-- Blog / Writing -->
+<!-- Blog / Writing: hidden until there are posts. Remove this comment wrapper (and uncomment the nav link) to restore.
 <section id="blog">
   <div class="section-header">
     <h2>Writing</h2>
@@ -297,14 +339,15 @@
     <span class="topic">Outreach</span>
   </a>
 </section>
+-->
 
 <footer>
-  <span class="foot-note">Upanshu Lakhani · Ashoka University · 2025</span>
+  <span class="foot-note">Upanshu Lakhani · Ashoka University · 2026</span>
   <div class="foot-links">
     <a href="mailto:upanshu.lakhani_ugt2023@ashoka.edu.in">Email</a>
-    <a href="https://github.com/upanshu-lakhani" target="_blank">GitHub</a>
+    <a href="https://github.com/upanshu1310" target="_blank">GitHub</a>
     <a href="https://linkedin.com/in/upanshu-lakhani" target="_blank">LinkedIn</a>
-    <a href="CV.pdf" target="_blank">CV</a>
+    <a href="CV_updated.pdf" target="_blank">CV</a>
   </div>
 </footer>
 
