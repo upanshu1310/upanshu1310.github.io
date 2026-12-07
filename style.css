@@ -154,6 +154,7 @@ section {
 .about-body { color: var(--ink-mid); font-size: 1rem; }
 .about-body p { margin-bottom: 1rem; }
 .about-body p:last-child { margin-bottom: 0; }
+.about-body a, .desc a { color: var(--accent); }
 
 /* ── Coursework ── */
 .course-grid {
@@ -333,6 +334,20 @@ section {
 }
 .talk-item h3 { font-size: 0.97rem; font-weight: 400; }
 .talk-venue { font-size: 0.88rem; font-style: italic; color: var(--ink-light); }
+.role-item .talk-date { min-width: 130px; }
+@media (max-width: 480px) {
+  .role-item { flex-direction: column; gap: 0.1rem; }
+}
+.subhead {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 1.5rem 0 0.25rem;
+}
+.section-header + .subhead { margin-top: 0; }
 
 /* ── Footer ── */
 footer {
