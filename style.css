@@ -250,6 +250,7 @@ section {
   border-bottom: 1px solid currentColor;
   padding-bottom: 1px;
 }
+.read-link + .read-link { margin-left: 1.25rem; }
 
 /* ── Projects ── */
 .project-item {

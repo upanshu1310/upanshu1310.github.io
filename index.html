@@ -48,7 +48,7 @@
   </div>
   <div class="about-body">
     <p>
-      I'm a mathematics major at Ashoka University (CGPA 3.80/4; major GPA 3.88/4; Dean's List in
+      I'm a mathematics major at Ashoka University (CGPA 3.80/4; major GPA 3.89/4; Dean's List in
       four of six semesters), with a minor in Physics and a concentration in Astronomy. Before Ashoka
       I studied Physics at Mithibai College, Mumbai (CGPA 9.2/10; transferred after 1st year),
       and before that completed my A Levels at Podar International School with A* in Physics,
@@ -92,8 +92,8 @@
         <li>Mathematical Modelling (ODEs)</li>
         <li>Elementary Differential Geometry</li>
         <li>Graduate Geometry</li>
-        <li>Algebra 2<em class="course-note">(current)</em></li>
-        <li>Fourier Analysis<em class="course-note">(current)</em></li>
+        <li>Algebra 2</li>
+        <li>Fourier Analysis</li>
       </ul>
     </div>
     <div class="course-group">
@@ -113,9 +113,9 @@
         <li>Physics of the Universe</li>
         <li>Observing the Cosmos</li>
         <li>Cosmic Messengers 1 (Theory)</li>
-        <li>Statistical Mechanics<em class="course-note">(current)</em></li>
-        <li>General Relativity &amp; Cosmology<em class="course-note">(current)</em></li>
-        <li>Computational Physics<em class="course-note">(current)</em></li>
+        <li>Statistical Mechanics</li>
+        <li>General Relativity &amp; Cosmology</li>
+        <li>Computational Physics</li>
       </ul>
     </div>
   </div>
@@ -215,6 +215,58 @@
       under the mentorship of Dr. Mohit Upmanyu (Chennai Mathematical Institute).
     </p>
     <a class="read-link" href="Upanshu_LGP2025_Apprenticeship.pdf" target="_blank">Read article →</a>
+  </div>
+</section>
+
+<!-- Course Projects -->
+<section id="course-projects">
+  <div class="section-header">
+    <h2>Course Projects</h2>
+    <span class="tag">Selected</span>
+  </div>
+
+  <div class="research-item">
+    <div class="research-meta">
+      <span class="year">Dec 2026</span>
+    </div>
+    <h3>The Vicsek Model of Collective Motion</h3>
+    <p class="supervisors">
+      Final project, Computational Physics, Ashoka University. Instructor: Prof. Somendra M. Bhattacharjee.
+    </p>
+    <p class="desc">
+      Reproduces the noise-driven order–disorder transition of Vicsek et al. (1995). The project
+      simulates self-propelled particles in a periodic box in Python (NumPy/SciPy) with k-d tree
+      neighbour search, checked against a brute-force version, for up to N = 4000. Noise sweeps at
+      two densities reproduce the transition and its sharpening with system size, and the
+      high-noise order parameter matches the finite-size floor 0.886/√N. A single-size fit gives
+      β ≈ 0.54 (published: 0.45 ± 0.07), sensitive to the fit range. A p5.js version with a noise
+      slider was used for live demos.
+    </p>
+    <a class="read-link" href="https://github.com/upanshu1310/vicsek-model" target="_blank">Code →</a>
+    <a class="read-link" href="Vicsek_presentation.pdf" target="_blank">Slides →</a>
+    <a class="read-link" href="https://editor.p5js.org/upanshulakhani/full/tRhPZ1_Pp" target="_blank">Run sketch →</a>
+  </div>
+
+  <div class="research-item">
+    <div class="research-meta">
+      <span class="year">Dec 2026</span>
+    </div>
+    <h3>The Raychaudhuri Equation and Gravitational Focusing</h3>
+    <p class="supervisors">
+      Final project, Introduction to General Relativity and Application to Cosmology, Ashoka
+      University. Instructor: Prof. Suratna Das.
+    </p>
+    <p class="desc">
+      A blackboard talk and a four-page report on how a bundle of timelike geodesics evolves.
+      Starting from the deviation tensor B<sub>αβ</sub> = ∇<sub>β</sub>u<sub>α</sub>, the report
+      builds intuition with worked 2D examples of expansion, shear and rotation, then splits B into
+      these parts in 3D and works through the derivation of the Raychaudhuri equation step by step,
+      following Poisson’s <em>A Relativist’s Toolkit</em>. Assuming the strong energy condition
+      and zero rotation, it proves the focusing result: a converging congruence reaches a caustic
+      within proper time τ ≤ 3/|θ<sub>0</sub>|. It also explains why a caustic is a singularity of
+      the congruence, not of spacetime.
+    </p>
+    <a class="read-link" href="Raychaudhuri_report.pdf" target="_blank">Read report →</a>
   </div>
 </section>
 
